@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="ConfigLayoutSchema.xsd">
+    <hlayout id="MainLayout">
+        <vlayout id="GeneralGroup" border="true">
+            <title>config.general.title</title>
+
+            <toggle id="EnableExperienceMultiplierToggle">
+                <contentId>config.enable_experience_multiplier.name</contentId>
+                <tooltip>config.enable_experience_multiplier.tooltip</tooltip>
+            </toggle>
+
+            <topic>config.experience_multiplier.title</topic>
+            <input id="ExperienceMultiplierInput" char_limit="32">
+                <placeholder>config.experience_multiplier.placeholder</placeholder>
+            </input>
+            <text id="config.experience_multiplier.description">config.experience_multiplier.description</text>
+        </vlayout>
+    </hlayout>
+
+    <hlayout id="CurrentElementMultipliersLayout">
+        <vlayout id="ElementMultipliersGroup" border="true">
+            <title>config.element_multipliers.title</title>
+            <text id="config.element_multipliers.description">config.element_multipliers.description</text>
+
+            <topic>config.element_multipliers.current.title</topic>
+            <one_choice id="ElementMultiplierDropdown" type="dropdown" value="0">
+                <choice>
+                    <contentId>config.element_multipliers.no_overrides</contentId>
+                </choice>
+            </one_choice>
+
+            <hlayout id="ElementMultiplierButtonsLayout">
+                <button id="RemoveElementMultiplierButton">
+                    <contentId>config.element_multipliers.remove.name</contentId>
+                    <tooltip>config.element_multipliers.remove.tooltip</tooltip>
+                </button>
+                <button id="ClearElementMultipliersButton">
+                    <contentId>config.element_multipliers.clear.name</contentId>
+                    <tooltip>config.element_multipliers.clear.tooltip</tooltip>
+                </button>
+            </hlayout>
+        </vlayout>
+    </hlayout>
+
+    <hlayout id="ElementMultipliersLayout">
+        <vlayout id="ElementMultipliersAddUpdateGroup" border="true">
+            <topic>config.element_multipliers.add_update.title</topic>
+            <text id="config.element_multipliers.add_update.description">config.element_multipliers.add_update.description</text>
+            <input id="ElementSearchInput" char_limit="80">
+                <placeholder>config.element_multipliers.search.placeholder</placeholder>
+            </input>
+            <one_choice id="ElementDropdown" type="dropdown" value="0">
+                <choice>
+                    <contentId>config.element_multipliers.no_matches</contentId>
+                </choice>
+            </one_choice>
+            <input id="ElementMultiplierInput" char_limit="32">
+                <placeholder>config.element_multipliers.multiplier.placeholder</placeholder>
+            </input>
+            <button id="AddElementMultiplierButton">
+                <contentId>config.element_multipliers.add_update.name</contentId>
+                <tooltip>config.element_multipliers.add_update.tooltip</tooltip>
+            </button>
+        </vlayout>
+    </hlayout>
+</config>

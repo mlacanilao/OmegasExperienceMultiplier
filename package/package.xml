@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Meta>
+  <title>Omega's Experience Multiplier</title>
+  <id>omegaplatinum.elin.omegasexperiencemultiplier</id>
+  <author>OmegaPlatinum</author>
+  <loadPriority>100</loadPriority>
+  <description>
+    Multiplies experience gains.
+    経験値の獲得量に倍率を適用します。
+
+    [h1] Features [/h1]
+    [list]
+    [*] Lets players set a global positive EXP multiplier through the configuration file or Mod Options if installed.
+    [*] Lets players set custom multipliers for specific element IDs.
+    [*] Leaves zero and negative EXP changes unchanged.
+    [*] Compatible with NoGainExpLimit. Other EXP multiplier mods may not work correctly with NoGainExpLimit.
+    [/list]
+
+    [h1] Compatibility [/h1]
+    This mod works with existing save files.
+
+    [h1] Optional Mod [/h1]
+    This mod requires the [b]Mod Options[/b] mod only for accessing the in-game Config menu. The core EXP multiplier still works without it if you edit the config file manually. Please subscribe to the [b]Mod Options[/b] mod for menu-based configuration:
+    [list]
+    [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3381182341]https://steamcommunity.com/sharedfiles/filedetails/?id=3381182341[/url]
+    [/list]
+
+    [h1] Configuration Variables [/h1]
+
+    [h2] Enable Experience Multiplier [/h2]
+    Controls whether positive element EXP gains are multiplied.
+    [code] Default: true [/code]
+
+    [h2] Experience Multiplier [/h2]
+    Multiplies positive raw element EXP before vanilla EXP processing runs.
+    Values below 0 are treated as 0.
+    A value of 1 keeps vanilla EXP unchanged.
+    Very large results are clamped to a vanilla-safe maximum value.
+    [code] Default: 2.0 [/code]
+
+    [h2] Element Multipliers [/h2]
+    Optional per-element EXP multipliers in the format elementId=multiplier;elementId=multiplier.
+    Configured elements use their own multiplier. Unlisted elements use Experience Multiplier.
+    Values below 0 are treated as 0. A value of 1 keeps vanilla EXP unchanged for that element.
+    Example: 261=3;72=0.5
+    [code] Default: empty [/code]
+
+    [h1] Configuration File Location [/h1]
+    If needed, users can also edit the configuration file directly:
+    [code] Steam\steamapps\common\Elin\BepInEx\config\omegaplatinum.elin.omegasexperiencemultiplier.cfg [/code]
+
+    [img] https://img.shields.io/badge/Supports%20Game%20Version-EA%2023.295%20Stable-green [/img]
+
+    [h1] 特徴 [/h1]
+    [list]
+    [*]設定ファイル、または Mod Options が導入されている場合は Mod Options から、正のEXP獲得に適用する全体倍率を設定できます。
+    [*]特定の要素IDに専用の倍率を設定できます。
+    [*]0以下のEXP変化は変更しません。
+    [*]NoGainExpLimit と互換性があります。他のEXP倍率MODは NoGainExpLimit と正しく動作しない場合があります。
+    [/list]
+
+    [h1] 互換性 [/h1]
+    このMODは既存のセーブデータで動作します。
+
+    [h1] 任意MOD [/h1]
+    このMODで [b]Mod Options[/b] MOD が必要になるのは、ゲーム内の Config メニューにアクセスする場合のみです。設定ファイルを手動で編集する場合、EXP倍率機能自体はこれなしでも動作します。メニューから設定したい場合は、以下の [b]Mod Options[/b] MOD を利用してください。
+    [list]
+    [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3381182341]https://steamcommunity.com/sharedfiles/filedetails/?id=3381182341[/url]
+    [/list]
+
+    [h1] 設定変数 [/h1]
+
+    [h2] Enable Experience Multiplier [/h2]
+    正のエレメントEXP獲得に倍率を適用するかどうかを設定します。
+    [code] デフォルト: true [/code]
+
+    [h2] Experience Multiplier [/h2]
+    正の生エレメントEXPに、バニラのEXP処理が実行される前に倍率を適用します。
+    0未満の値は0として扱われます。
+    1にするとバニラのEXPから変更されません。
+    非常に大きな結果は、バニラ処理で安全な最大値に制限されます。
+    [code] デフォルト: 2.0 [/code]
+
+    [h2] Element Multipliers [/h2]
+    要素ごとの任意のEXP倍率です。形式は elementId=multiplier;elementId=multiplier です。
+    設定された要素は専用の倍率を使用します。未設定の要素は Experience Multiplier を使用します。
+    0未満の値は0として扱われます。1にすると、その要素はバニラのEXPから変更されません。
+    例: 261=3;72=0.5
+    [code] デフォルト: 空 [/code]
+
+    [h1] 設定ファイルの場所 [/h1]
+    必要に応じて、以下の場所から設定ファイルを直接編集することもできます：
+    [code] Steam\steamapps\common\Elin\BepInEx\config\omegaplatinum.elin.omegasexperiencemultiplier.cfg [/code]
+
+    [img] https://img.shields.io/badge/対応ゲームバージョン-EA%2023.295%20Stable-green [/img]
+  </description>
+  <tags>Balance, QoL</tags>
+  <visibility>Public</visibility>
+  <version>0.23.295</version>
+</Meta>
